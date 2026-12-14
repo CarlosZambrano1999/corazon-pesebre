@@ -83,7 +83,50 @@ export default function Home() {
         </div>
       </section>
       <section id="como-funciona" className="steps section-pad"><div className="container"><div className="center-heading"><p className="eyebrow">ASÍ DE SENCILLO ES SUMARTE</p><h2>Tres pasos. Mucho corazón.</h2></div><div className="step-grid">{[{ icon: BookOpen, title: 'Encuentra tu libro', text: 'Explora la colección y descubre una historia que quieras llevar a casa.' }, { icon: Heart, title: 'Haz tu mejor puja', text: 'Completa tus datos y el monto. Sin cuentas ni contraseñas para participar.' }, { icon: Utensils, title: 'Comparte esperanza', text: 'Si ganas, coordinamos tu pago y entrega. Tu aporte se convierte en nacatamales.' }].map(({ icon: Icon, title, text }) => <div className="step" key={title}><span><Icon size={27} strokeWidth={1.5} /></span><h3>{title}</h3><p>{text}</p></div>)}</div></div></section>
-      <section className="quote-section"><div className="container"><span className="quote-star">✦</span><p className="eyebrow">UN LUGAR PARA ÉL</p><blockquote>“Si Jesucristo nació en un pesebre excavado en una roca, ¿por qué no habría de venir y vivir en nuestros corazones de piedra? Si Él nació en un establo, ¿por qué el establo de nuestras almas no habría de convertirse en una habitación para Él?”</blockquote><p className="quote-credit">CHARLES H. SPURGEON</p><div className="quote-line" /></div></section>
+      <section className="quote-section"><div className="container"><blockquote>“Si Jesucristo nació en un pesebre excavado en una roca, ¿por qué no habría de venir y vivir en nuestros corazones de piedra? Si Él nació en un establo, ¿por qué el establo de nuestras almas no habría de convertirse en una habitación para Él?”</blockquote><p className="quote-credit">CHARLES H. SPURGEON</p><div className="quote-line" /></div></section>
+      <section id="causa" style={{ padding: '24px 0' }}>
+  <div
+    className="container"
+    style={{
+      display: 'flex',
+      flexWrap: 'wrap',
+      alignItems: 'center',
+      gap: '14px 32px',
+      padding: '24px',
+      background: '#f0f7fc',
+      border: '1px solid #dceaf5',
+      borderRadius: '8px',
+    }}
+  >
+    <h2
+      style={{
+        flex: '1 1 230px',
+        margin: 0,
+        color: '#2b5879',
+        fontSize: '28px',
+        lineHeight: 1.25,
+        letterSpacing: '-0.5px',
+      }}
+    >
+      Una mesa para compartir.
+    </h2>
+
+    <p
+      style={{
+        flex: '2 1 360px',
+        minWidth: 0,
+        margin: 0,
+        color: '#526574',
+        fontSize: '16px',
+        lineHeight: 1.75,
+      }}
+    >
+      Subastamos libros para preparar y regalar nacatamales
+      a quienes más lo necesitan. Al participar, nos ayudas
+      a compartir una comida hecha con cariño esta Navidad.
+    </p>
+  </div>
+</section>
       <section className="faq section-pad"><div className="container faq-grid"><div><p className="eyebrow">ANTES DE ABRIR EL LIBRO</p><h2>Quizás te<br />preguntes…</h2><p>Todo lo que necesitas saber<br />para participar con confianza.</p></div><div className="faq-list">{questions.map(([q, a], i) => <div className="faq-item" key={q}><button onClick={() => setFaq(faq === i ? null : i)} aria-expanded={faq === i} aria-controls={`faq-${i}`}>{q}{faq === i ? <Minus size={18} /> : <Plus size={18} />}</button>{faq === i && <p id={`faq-${i}`}>{a}</p>}</div>)}</div></div></section>
       <section id="privacidad" className="privacy"><div className="container"><ShieldCheck size={23} /><div><h3>Tu confianza también importa.</h3><p>Usamos tu nombre, correo, identidad y celular únicamente para vincular tus pujas y gestionar la subasta, el pago y la entrega. No publicamos estos datos. Para consultar, corregir o solicitar su eliminación, comunícate con el equipo por el mismo medio con el que te contacte al cerrar la subasta. Mientras exista una puja activa, su eliminación debe coordinarse con el equipo.</p></div></div></section></main>
     <footer><div className="container footer-top"><Brand /><p>Historias que alimentan.<br />Corazones que comparten.</p><a href="/admin/">Administración</a></div><div className="container footer-bottom"><span>© {new Date().getFullYear()} Corazón Pesebre</span><span>Hecho con fe, libros y mucho <Heart size={12} /></span><a href="#privacidad">Privacidad</a></div></footer>
