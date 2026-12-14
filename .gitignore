@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env*
+!.env.example
+.npm-cache/
+*.tsbuildinfo
+functions/lib/
+out/
+*.tar.gz
+.firebase/
+*-debug.log
